@@ -114,6 +114,10 @@ LinkedIn: https://www.linkedin.com/in/swati-sinha-193334140/
 Live Preview: https://swatisinha1200.github.io/login-page/
 ---
 
+## Preview
+
+![Login Page](assets/preview.png)
+
 ## License
 
 This project is licensed under the MIT License.
