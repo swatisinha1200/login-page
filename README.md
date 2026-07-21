@@ -111,6 +111,7 @@ GitHub: https://github.com/swatisinha1200
 
 LinkedIn: https://www.linkedin.com/in/swati-sinha-193334140/
 
+Live Preview: https://swatisinha1200.github.io/login-page/
 ---
 
 ## License
