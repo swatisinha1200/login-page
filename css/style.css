@@ -1,0 +1,85 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+  border: 0;
+  padding: 0;
+}
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #3b5998, #8b2671);
+}
+.container {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.login-form {
+  width: 100%;
+}
+
+.login-form h1 {
+  margin-top: 2px;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 24px;
+}
+.login-form hr {
+  display: block;
+  width: calc(100% + 80px);
+  margin: 0 -40px 20px;
+  border: 0;
+  height: 2px;
+  background: #ccc;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: none;
+  border-bottom: 2px solid #ccc;
+}
+.login-form input[type="text"]:focus,
+.login-form input[type="password"]:focus {
+  outline: none;
+  border-bottom: 2px solid #3b5998;
+}
+.login-form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #a3bd11;
+  color: #000;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 2px solid #ccc;
+}
+.login-form button:hover {
+  background-color: #ccc;
+}
+.login-form label,
+.login-form a {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #333;
+  font-size: 14px;
+}
+.register-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-top: 15px;
+}
+.register-link a {
+  color: #0d70c1;
+  text-decoration: none;
+}
